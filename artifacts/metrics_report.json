@@ -1,0 +1,178 @@
+{
+  "dataset_summary": {
+    "total_flows": 18000,
+    "unique_src_ips": 200,
+    "unique_dst_ips": 325,
+    "total_bytes": 538520257.0,
+    "mean_duration_sec": 6.33,
+    "malicious_flows": 2520,
+    "malicious_rate": 0.14
+  },
+  "split": {
+    "train_flows": 13500,
+    "test_flows": 4500,
+    "test_malicious": 1000
+  },
+  "models": {
+    "supervised_ml": {
+      "roc_auc": 0.9665,
+      "pr_auc": 0.9615,
+      "precision": 1.0,
+      "recall": 0.527,
+      "f1": 0.6902,
+      "confusion_matrix": [
+        [
+          3500,
+          0
+        ],
+        [
+          473,
+          527
+        ]
+      ]
+    },
+    "deep_anomaly": {
+      "roc_auc": 0.9999,
+      "pr_auc": 0.9998,
+      "precision": 0.9497,
+      "recall": 1.0,
+      "f1": 0.9742,
+      "confusion_matrix": [
+        [
+          3447,
+          53
+        ],
+        [
+          0,
+          1000
+        ]
+      ]
+    },
+    "cybersentinel_hybrid": {
+      "roc_auc": 1.0,
+      "pr_auc": 1.0,
+      "precision": 0.995,
+      "recall": 1.0,
+      "f1": 0.9975,
+      "confusion_matrix": [
+        [
+          3495,
+          5
+        ],
+        [
+          0,
+          1000
+        ]
+      ]
+    }
+  },
+  "zero_day_benchmark": {
+    "count": 555,
+    "supervised_ml_recall": 0.1477,
+    "deep_anomaly_recall": 1.0,
+    "hybrid_high_threat_recall": 1.0,
+    "hybrid_medium_threat_recall": 1.0
+  },
+  "by_attack_category": {
+    "BENIGN": {
+      "count": 3500,
+      "avg_severity": 3.3,
+      "avg_anomaly_score": 0.0913,
+      "detected_rate": 0.0014
+    },
+    "BOTNET_C2_BEACON": {
+      "count": 77,
+      "avg_severity": 96.9,
+      "avg_anomaly_score": 0.9115,
+      "detected_rate": 1.0
+    },
+    "BRUTE_FORCE_AUTH": {
+      "count": 95,
+      "avg_severity": 96.6,
+      "avg_anomaly_score": 0.9019,
+      "detected_rate": 1.0
+    },
+    "DATA_EXFILTRATION": {
+      "count": 71,
+      "avg_severity": 99.3,
+      "avg_anomaly_score": 0.9793,
+      "detected_rate": 1.0
+    },
+    "DOS_SYN_FLOOD": {
+      "count": 120,
+      "avg_severity": 99.9,
+      "avg_anomaly_score": 0.9962,
+      "detected_rate": 1.0
+    },
+    "PORT_SCAN_RECON": {
+      "count": 82,
+      "avg_severity": 98.9,
+      "avg_anomaly_score": 0.9684,
+      "detected_rate": 1.0
+    },
+    "UNSEEN_DNS_TUNNELING": {
+      "count": 277,
+      "avg_severity": 91.0,
+      "avg_anomaly_score": 0.9785,
+      "detected_rate": 1.0
+    },
+    "UNSEEN_LATERAL_SMB_WORM": {
+      "count": 278,
+      "avg_severity": 82.1,
+      "avg_anomaly_score": 0.966,
+      "detected_rate": 1.0
+    }
+  },
+  "feature_importances": {
+    "bytes_per_packet_in": 0.6878,
+    "log_packets_out": 0.1174,
+    "log_bytes_out": 0.0616,
+    "is_privileged_port": 0.0455,
+    "byte_asymmetry": 0.0324,
+    "syn_ratio": 0.0207,
+    "log_packets_in": 0.0076,
+    "rst_ratio": 0.0067,
+    "protocol_idx": 0.0066,
+    "log_bytes_in": 0.0037,
+    "bytes_per_packet_out": 0.0037,
+    "is_rare_high_port": 0.0027,
+    "is_external_src": 0.002,
+    "service_idx": 0.001,
+    "log_duration": 0.0004,
+    "service_bytes_out_z": 0.0001,
+    "service_duration_z": 0.0001,
+    "unique_dst_hosts_1m": 0.0,
+    "log_packet_rate": 0.0,
+    "failed_logins": 0.0,
+    "unique_dst_ports_1m": 0.0,
+    "hour_cos": 0.0,
+    "log_bytes_per_sec": 0.0,
+    "hour_sin": 0.0
+  },
+  "autoencoder_loss": [
+    0.14152,
+    0.06063,
+    0.04383,
+    0.03592,
+    0.03114,
+    0.02814,
+    0.0253,
+    0.02294,
+    0.02163,
+    0.02054,
+    0.01965,
+    0.01894,
+    0.01848,
+    0.01813,
+    0.01777,
+    0.01745,
+    0.01717,
+    0.0169,
+    0.0167,
+    0.01645,
+    0.01623,
+    0.01602,
+    0.01582,
+    0.01562
+  ]
+}

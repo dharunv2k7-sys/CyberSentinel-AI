@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+build/
+dist/
+*.egg-info/
+
+# Artifacts & heavy CSVs
+artifacts/*.pt
+artifacts/*.joblib
+artifacts/*.pkl
+artifacts/*.parquet
+data/*.csv
+data/*.parquet
+
+# Caches & logs
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+*.log
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
